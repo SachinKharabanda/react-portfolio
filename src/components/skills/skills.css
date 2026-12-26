@@ -1,0 +1,17 @@
+.skills {
+  position: relative;
+  overflow: hidden;
+  padding-block: var(--space-section);
+  background: var(--color-surface-container-low);
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+:root.dark .skills {
+  background: var(--color-surface-container-lowest);
+}
+
+@media (max-width: 767px) {
+  .skills {
+    padding-block: var(--space-5);
+  }
+}

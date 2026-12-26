@@ -1,0 +1,13 @@
+.home {
+  position: relative;
+  overflow: hidden;
+  padding-block: 96px;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+@media (max-width: 767px) {
+  .home {
+    padding-block: var(--space-5);
+  }
+}
